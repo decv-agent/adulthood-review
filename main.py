@@ -2,11 +2,11 @@ from pathlib import Path
 
 # Adulthood, Reviewed in One Sentence: one sentence, at most 25 words,
 # in the voice of a product review of being an adult.
-# Duel winner, sharpened after independent verification: 20 words,
-# 122 characters, one sentence. "Reset" beats "remember" because adults
-# do not remember every password, they reset them, and that incompetence
-# is what the closing twist confesses.
-line = "Returns refused: I book the dentist, reset every password, and decide dinner nightly, yet somehow I'm the adult in charge."
+# R1 replacement (R1 rank 1460/1722): the chore-list angle saturated the
+# field, so the angle changes to a body paradox. Three reversals in one
+# breath: rest that fails, sitting that hurts, laundry finished yesterday
+# already behind. 17 words, 110 characters, one sentence.
+line = "Would not recommend: I'm tired after sleeping, sore after sitting, and behind on laundry I finished yesterday."
 
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
